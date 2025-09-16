@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>home</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+    <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      background: linear-gradient(135deg, #f3e7e9, #e3eeff);
+    }
+
+    .bg-dark-nav {
+      background-color: #343a40 !important; /* Dark Navigation Bar */
+    }
+
+    .hero {
+      height: 60vh;
+      background: linear-gradient(135deg, #6f4f37, #d8c7b9); /* Brownish creamy gradient */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+    }
+
+    .intro {
+      background: linear-gradient(to right, #fff, #f9f9f9);
+      padding: 40px 0;
+      text-align: center;
+    }
+
+    .featured .card {
+      transition: transform 0.3s;
+    }
+
+    .featured .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .featured img {
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .reviews {
+      background: linear-gradient(to right, #fdfbfb, #ebedee);
+      padding: 40px 0;
+    }
+
+    .reviews .p-3 {
+      border: 1px solid #ccc;
+      border-radius: 0;
+    }
+  </style>
+</head>
+<body>
+    <header class="sticky-top bg-dark-nav">
+    <nav class="navbar navbar-expand-lg navbar-dark px-4">
+      <a class="navbar-brand" href="#">Cafe Sorso</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h1 class="display-4">Welcome to Cafe Sorso</h1>
+      <p class="lead">Brewed with passion, served with love.</p>
+      <a href="menu.html" class="btn btn-light">See Our Menu</a>
+    </div>
+  </section>
+
+  <section class="intro">
+    <div class="container">
+      <h2>About Our Cafe</h2>
+      <p>At Cafe Sorso, we offer the finest coffee and handcrafted pastries in a cozy and welcoming space.</p>
+    </div>
+  </section>
+
+  <section class="featured py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center mb-4">Featured Items</h2>
+      <div class="row g-4">
+        <div class="col-md-3">
+          <div class="card text-center">
+            <img src="https://buxtrade.de/cdn/shop/files/Espresso_1800x.jpg?v=1722507129" class="card-img-top" alt="Espresso">
+            <div class="card-body">
+              <h5 class="card-title">Espresso</h5>
+              <p class="card-text">A rich and bold shot of espresso.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="card text-center">
+            <img src="https://img.freepik.com/free-photo/cup-coffee-with-heart-drawn-foam_1286-70.jpg?semt=ais_hybrid&w=740" class="card-img-top" alt="Cappuccino">
+            <div class="card-body">
+              <h5 class="card-title">Cappuccino</h5>
+              <p class="card-text">A creamy, foamy coffee with a touch of elegance.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="card text-center">
+            <img src="https://breadsandsweets.com/wp-content/uploads/2021/08/croissant-blog-2.jpg" class="card-img-top" alt="Croissant">
+            <div class="card-body">
+              <h5 class="card-title">Croissant</h5>
+              <p class="card-text">Flaky, buttery goodness—perfect with any coffee.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="card text-center">
+            <img src="https://images.pexels.com/photos/28744927/pexels-photo-28744927.jpeg?cs=srgb&dl=pexels-zeynep-sahin-363019162-28744927.jpg&fm=jpg" class="card-img-top" alt="Iced Latte">
+            <div class="card-body">
+              <h5 class="card-title">Iced Latte</h5>
+              <p class="card-text">Chilled and refreshing, ideal for warm days.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="reviews py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">What Our Customers Say</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="p-3">“Best coffee and croissants in town. Cozy place and great staff!”</div>
+        </div>
+        <div class="col-md-4">
+          <div class="p-3">“Perfect spot to relax with friends and enjoy a warm cup.”</div>
+        </div>
+        <div class="col-md-4">
+          <div class="p-3">“The pastries are out of this world! Highly recommend.”</div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer class="bg-dark text-white text-center py-4 mt-5">
+  <div class="container">
+    <p class="mb-1">© 2025 Cafe Sorso. All rights reserved.</p>
+    <p class="mb-0">Follow us on 
+      <a href="#" class="text-warning text-decoration-none">Instagram</a> | 
+      <a href="#" class="text-warning text-decoration-none">Facebook</a>
+    </p>
+  </div>
+</footer>
+
+</body>
+</html>
